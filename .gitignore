@@ -1,0 +1,21 @@
+# Sensitive / local
+*.kubeconfig
+kubeconfig
+.kube/config
+.env
+.envrc
+secrets/
+*.key
+*.pem
+age-key.txt
+
+# Runtime
+__pycache__/
+*.pyc
+.molecule/
+*.log
+
+# Editor
+.vscode/
+.idea/
+*.swp
